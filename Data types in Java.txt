@@ -1,0 +1,4 @@
+DATA Types in Java
+1. Primitive Data Types - int, float, long, double, short, bool, char, byte.
+2. Non-Primitive Data Types - we will discussed in later
+

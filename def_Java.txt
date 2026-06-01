@@ -1,0 +1,101 @@
+
+=>Java is high level  programming Language 
+=>Java is platform independent in java programming language
+
+
+
+
+
+
+
+
+ 
+
+==========================================================-=======
+Problem with previous language:=>
+1)Machine level(Low level) language:=> It is base on binary digits
+ 0 & 1 the programmer is not comfortable with Machine level
+ language b/c each instruction take more time & each code is 
+ converted into the binary form  0 & 1 
+2)Assembly language:=> The Assembly language it used in 
+  mnemonics  code such as ADD,SUB,MUL ,DIV,STRORE ,MOVE ..etc
+  these mnemonics vary o/s to o/s it is platform dependent
+  then becone high level language
+  
+3)High Level Language:=> It is just like english like word
+its humns readable code & programmer can be easily understand
+it is used general purpose programming language its platform 
+independent  source code. it used developed system software &
+application software . ex C,C++ ,java ,python etc
+4)IOT & AI
+
+C
+struct student {
+   char name[15];
+   int id;
+   float marks ;
+   
+}  
+C++
+class  student {
+ private:
+   char name[15];
+   int id;
+   float marks ;
+   :
+ public :
+   get()
+   show()
+   
+}   
+=============================================
+Java is platform independent in java programming language:=>
+
+The after compilation of the .java file to create byte code 
+(.class file ) The byte is intermediate code its symbolic form
+
+it is solve two problem :=:
+1)Potablity:=> The byte code can be generated in windows  can be 
+execute different o/s ex (Linux,MAC)
+2)Security:=> It is bug free 
+    The byte code is highly optimised set of instruction to
+be executed in side JVM(Java Virtual Machine=> (JRE + API))	
+
+JVM provide at time two Translator :=>
+    JIT=>JUST-IN-TIME (Compiler):=>JIT compiler is part of
+	which selected portion  byte code are compiled into the
+	machine code 
+	Java Interpreter:=>
+	
+=================================================
+public static void main()
+Main():=> The main function its begining excution
+of java application (Desktop application) it is pprovided by java technology
+& body is defined by the programmer & called by the JVM
+Note - Every desktop application have one main function
+
+Void => It is return type of main function can't return any 
+
+ 
+   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   
+  

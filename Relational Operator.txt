@@ -1,0 +1,15 @@
+Relation Operator
+== Is equal to
+!= Is not equal to
+<= Is less than equal to
+< Is less than
+> Is Greater than
+>= Is Greater than equal to
+
+
+Result :=>
+ Java / Python true /True or false /False
+ C/C++ 1 for true 0 for false
+ 
+ boolean rs = x ==y
+ x!=y

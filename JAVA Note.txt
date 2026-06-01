@@ -1,0 +1,141 @@
+ 
+Java is high level programming language.
+Java is platform independent in java programming language.
+All the source code written plain text file & saving with ".java" extention
+
+Java is an Opensource Technology,Opensource means java software can be downloaded free of cost on
+official website.
+but words is apply last version of JDK1.11 from jdk1.12 this paid.
+Opensource means the java also provide all source code (.java file) coressponding java API (class Library)
+for study point of view.
+
+=> Java is programming Language & Platform
+	*Java provide own runtime environment, Which called JVM that is JRE & API.
+	*Java is Object oriented proogramming language.
+	They support all feature of Oop's  & also support primitive data type.
+	Ex => C++, Java
+	
+	***Java is truly Object oriented proogramming language.
+	They support all feature of Oop's  & Can't support primitive data type.
+	all the task preformed in the form of Object.
+	
+	
+	Java SRC file extract
+	
+	C:\Program Files\Java\jdk-24\lib =>jar.rt
+	
+	To extract SRC.Zip file using jar command
+	
+	E:mysrc>jar -xf src.zip
+	
+	*******Java is truly Object oriented proogramming language. Two Resion of OOPs
+	1. In Java Every Primitive Data value are Represented in the Form object by Using the Wrapper
+	classs object 
+	
+	D.T  		Wrapper
+	Int 		Integer
+	char		Character
+	float		Float
+	
+	Ex :=
+		int x=10;
+		
+		Integer y= new Integer(100)
+		Integer y= 2000
+		
+	2. In Java every Value are converted into the string class Onject.
+	so java is truly object oriented Programming language
+	ex := Java, small talk
+	
+	Interview Question - why is java Object oriented language?
+	Java is Object oriented language, Kyuki ye oops ke sare concept ko support krti h.
+	second truly object oriented language ku h isliye h kyuki ye oops ke concept ko support 
+	to krti hi or primitive data ko bhi support krti h.
+	
+	Java Opps Feature =>
+	
+	OOP'saving
+	1.Object
+	2.Class
+	3.Encapsulation
+	
+	4.Inheritance
+	
+	5.Polymorphism
+	6.Abstraction
+
+	
+The after compilation of the .java file to create byte code(.class file )
+ The byte is intermediate code its symbolics form
+
+it is solve two problem :=
+1) portability := The byte code can be generated in windows can execute different o/s ex (Linux,Mac)
+2)Security:=> It is bug free
+ The byte code is highly optimisd set of instruction to be exected in side JVM
+(Java Virtal machine => (JRE + API)
+What is API?
+API full form is Application Programming interface.
+
+It is similar type of C/C++ is available in API in java its class Library 
+in form of Package
+The Core API available in rt.jar
+Its Keep Package wirthin class file. It Zip of Java.
+
+JVM provide at time two Translator :=> 
+
+	JIT => Just-IN-TIME (Compiler):=>JIT compiler is part of
+	which selected portion byte code are compiled into the
+	machine code.
+
+Compiler : The Compiler is responsible for generate machine code for the target
+O/S its platform dependent then become java language.
+
+=========================================================================================
+Problem with previous language:=>
+1)Machine level (Low level) language:=> It is base on binary digit 0 & 1 the programmer
+is not comfortable with machine level language b/c each instruction take more time
+& each mode is converted into the binary form 0 & 1
+2)Assembly language:=> The assembly language it uses in mnemonics code such as ADD,SUB,MUL
+DIV,STORE,MOVE ..et the mnemonics vary o/s to o/s it is platform dependent then become high
+level.
+3) High level language : => It is just like English word
+its humns readable code & programmer can be easily understand
+it is used general purpose programming language its platform
+Independent source code.It used developed system software
+& application software. ex C,C++,java, Python etc.
+4)IOT & AI
+
+C
+struct student {
+	char name[15];
+int id;
+float marks ;
+
+}
+C++
+class student {
+ private:
+char name[15];
+int id;
+float marks;
+:
+public :
+	get()
+	show()
+	
+}
+==========================================
+SDK (Standard development Kit) Tools
+
+	Javac (Compiler)=> To read a source code & Convert into
+	the byte code.
+
+	Java Interpreter =:>To read a byte code & convert into the machine code.
+	
+	JavaP(Decompiler)=>To read a source code & Convert into the byte code.
+	
+	Javadoc => To create a Documentation for the .java file.
+	Jar => (Java Archive utility) It is used to create a .jar file
+	Its Zip of java (Every API got in Java form of .jar file)
+	
+	& also it is used to extract .jar file and normal zip file.
