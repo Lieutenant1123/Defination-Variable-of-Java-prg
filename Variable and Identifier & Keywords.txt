@@ -1,0 +1,73 @@
+printf("x =%d",x)
+system.out.println("x = "+x+Y)
+"Hello " +"Hi"+ 20 +30 => hello hi 20 30
+
+Variable => The Variable is nothing it is name as memory
+location of Data Member which hold they value of Data
+They can be Changed during excution of a Programs.
+
+Keywords => The Keywords has  fixed meaning that can't be changed
+It is defined java technology
+List of Keywords :
+		int, float,class, interface public, private, protected,abstract,synchronized.
+		
+Identifires :=> The identifire is refer to the name of class interface, method(function), Variable && Constant variable
+These ate need a name known as identifires.
+"Any name suggest by the programmer in program"
+
+In Java Identifires cover three concepts : 
+1.Identifires rules
+2. Java Convension
+3.Java Bean Naming standard
+
+
+1. Identifires Rules : 
+			The Fisrr character must be start with alphabate &b
+			uder scor (_) and Signed (54)
+			Ex:= account , Account,_account , $account
+			
+2.After these character can combination of digit & under score
+ex:= account1_balence4,area2_of_circle3
+3. It can't be used special character & white space
+	year's, s+um - Invalid value
+	area of circle - invalid Value
+	area_of_circle - Valid value
+
+4) The cann't used Keywords as Identifire.
+	in abstract, if
+	while () { }
+	
+5). The can't start with digit
+	Ex: 1x,3x
+	
+6). The Java case sensitive language
+	Ex: sum, SUM,Sum,sUM,SuM.
+	
+	
+2--) Sun Java COnvension =>
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
